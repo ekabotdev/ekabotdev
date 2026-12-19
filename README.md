@@ -57,8 +57,8 @@ Understand the fundamentals. Build real projects. Write clean code. Never stop l
 - **Email:** ekabotdev@gmail.com
 - **LinkedIn:** [Ekaboto Frances](https://www.linkedin.com/in/ekabotdev/)
 - **Postman:** [TechSupply Public API Portfolio](https://www.postman.com/ekabotdev-3407354/workspace/tech-supply-public-api-portfolio)
-- **Freelancer:** [EkabotDev on Freelancer](freelancer.com/u/ekabotdev)
-- **YouTube:** [Ekabotdev](youtube.com/@ekabotdev)
+- **Freelancer:** [EkabotDev on Freelancer](https://freelancer.com/u/ekabotdev)
+- **YouTube:** [Ekabotdev](https://youtube.com/@ekabotdev)
 
 ---
 
