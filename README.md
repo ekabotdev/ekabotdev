@@ -9,7 +9,7 @@ I enjoy understanding how software works under the hood, solving real-world engi
 
 ### Featured Projects
 
-- **[TechSupply: Inventory Management API](https://github.com)** — Production-style inventory management REST API built with Java 21, Spring Boot, Spring Security (JWT & role-based access), Spring AI (Google Gemini), MySQL, and Flyway.
+- **[TechSupply: Inventory Management API](https://github.com/ekabotdev/tech-supply-inventory-management-api)** — Production-style inventory management REST API built with Java 21, Spring Boot, Spring Security (JWT & role-based access), Spring AI (Google Gemini), MySQL, and Flyway.
   - *Live Demo:* [Swagger UI](https://techsupply-api.onrender.com/) | *API Testing:* [Public Postman Collection](https://www.postman.com/ekabotdev-3407354/workspace/tech-supply-public-api-portfolio) *(Demo credentials in repo README)*
 - **[Library Management API](https://github.com/ekabotdev/library-management-api)** — RESTful library management backend featuring authentication, input validation, and relational database modeling with Java, Spring Boot, and MySQL.
 
@@ -58,7 +58,7 @@ Understand the fundamentals. Build real projects. Write clean code. Never stop l
 - **LinkedIn:** [Ekaboto Frances](https://www.linkedin.com/in/ekabotdev/)
 - **Postman:** [TechSupply Public API Portfolio](https://www.postman.com/ekabotdev-3407354/workspace/tech-supply-public-api-portfolio)
 - **Freelancer:** [EkabotDev on Freelancer](freelancer.com/u/ekabotdev)
-- **YouTube:** `https://www.youtube.com/@ekabotdev`
+- **YouTube:** [Ekabotdev](youtube.com/@ekabotdev)
 
 ---
 
